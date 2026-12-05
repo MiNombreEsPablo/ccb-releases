@@ -1,0 +1,119 @@
+# Guía de uso de CCB
+
+Para el consultor de Coach con Bigotes. CCB funciona en tu computadora, sin internet, y guarda
+una copia de tus datos en la carpeta de respaldos que elijas.
+
+## Instalar
+
+1. Descarga `CCB-Setup-X.Y.Z.exe` de la página de versiones y ábrelo. Se instala solo, sin
+   preguntas, y deja un acceso directo "CCB".
+   - La primera vez, Windows puede mostrar **"Windows protegió tu PC"**: haz clic en
+     **Más información → Ejecutar de todas formas**. Pasa porque la app aún no tiene firma
+     digital de pago; es normal.
+   - Alternativa sin instalar: `CCB-Portable-X.Y.Z.exe`, que se abre directo (por ejemplo,
+     desde una USB). La versión portátil **no se actualiza sola**.
+2. La versión instalada se **actualiza sola**: cuando hay una nueva, aparece una barra azul
+   con el botón "Reiniciar y actualizar".
+
+## Primer uso (5 minutos)
+
+1. **Ajustes → Respaldos → elige una carpeta** dentro de Google Drive, OneDrive o Dropbox
+   (CCB sugiere OneDrive si lo tienes). Hasta que lo hagas, verás un aviso amarillo arriba.
+2. **Ajustes → Consultor:** tu nombre como aparecerá en los reportes y tus categorías no
+   facturables (administración, traslados, ventas…).
+
+## Tu tiempo
+
+- **Cronómetro** (barra de arriba): escribe qué haces, elige el proyecto o la categoría no
+  facturable y pulsa **▶ Iniciar**. **■ Detener** al terminar. Solo hay un cronómetro a la vez.
+- **Hoy:** tus registros de los últimos 7 días. Haz clic en uno para corregirlo o borrarlo;
+  "+ Agregar tiempo" para registrar después.
+- **Hojas de tiempo:** la semana en una cuadrícula, con proyectos en las filas y días en las
+  columnas. Haz clic en una celda para agregar tiempo.
+- **Mis reportes:** horas por proyecto y tu **tarifa efectiva** (honorario fijo ÷ horas), y
+  cuánto tiempo no facturable te cuesta cada mes. Se exporta en PDF o CSV.
+
+Los proyectos se crean en **Clientes → (cliente) → Proyectos**, con su honorario fijo y su
+moneda (MXN o CLP).
+
+## Asistencia de un cliente
+
+### 1. Alta del cliente y ficha de reglas
+**Clientes → + Nuevo cliente.** Después llena la **ficha de reglas**, idealmente durante la
+evaluación con la empresa:
+
+| Sección | Qué defines |
+|---|---|
+| 1 General | Periodo de pago (quincenal, mensual o semanal) y moneda |
+| 2 Horarios | Entrada y salida por día y minutos de descanso **no checado** (p. ej. 120 = desayuno + comida). Un día sin horario es descanso pagado |
+| 3 Retardos y faltas | Tolerancia, cuántos retardos equivalen a una falta, qué hacer con días incompletos |
+| 4 Prenómina | Si se descuentan las faltas injustificadas (sí, no o según contrato) y el efecto de los retardos (nunca una multa) |
+| 5 Horas extra | Banco de tiempo, pago o no se consideran, y el mínimo de minutos para contar |
+| 6 Festivos | Los de ley y los de la empresa, y si se paga el festivo trabajado |
+| 7 Bonos | "¿La empresa cuenta con incentivos de cumplimiento de horario?" → reglas (p. ej. 0 retardos → $500) |
+| 8 Reportes | Quién recibe qué (Dirección, Finanzas, Nómina), firma del colaborador y formato |
+
+Guarda con **Guardar ficha** (barra de abajo).
+
+### 2. Importar el archivo del reloj
+1. En el reloj: exporta **"Todos los informes"** a la USB.
+2. En CCB: **Importar archivo del reloj → Elegir archivo…**
+3. Revisa la vista previa:
+   - El periodo del archivo y cuántos marcajes son **nuevos**. Si importas un archivo que se
+     traslapa con otro, los repetidos se ignoran.
+   - Cada **ID del reloj** con su colaborador. Para los IDs nuevos, CCB propone crearlos: pon
+     la **fecha de ingreso** de quien entró en este periodo y marca **Exento** a quien no
+     checa (el gerente, por ejemplo).
+   - **Hora del reloj:** si el reloj estaba adelantado 5 minutos, pon −5.
+4. **Importar.** El archivo original se guarda tal cual (puedes descargarlo después).
+
+Después, en **Colaboradores**, completa el **sueldo** de cada persona (por periodo: quincenal
+si el cliente paga quincenal).
+
+### 3. Revisar el periodo
+**Asistencia → (periodo)**:
+- **Días incompletos por resolver:** a alguien le falta la entrada o la salida. Revisa (en
+  cámaras, por ejemplo) y pulsa **Resolver**: fijar la salida, contar el día completo, falta
+  justificada o injustificada… **Todo ajuste necesita un motivo**, y puedes adjuntar
+  evidencia. Queda registrado en el reporte.
+- **Colaboradores:** haz clic en una persona para ver su calendario, con marcajes, horas netas,
+  retardos y estado de cada día. **Ajustar** sirve para corregir cualquier día. Un ajuste se
+  puede **deshacer**.
+- **Prenómina y bonos:** cada concepto con su cantidad, tarifa y base; quién gana cada bono y
+  por qué no ("✗ Retardos: 2 > 0").
+
+### 4. Cerrar y enviar
+1. **Cerrar periodo.** Para cerrar no debe quedar ningún día incompleto. Al cerrar, los números
+   se **congelan** y las horas extra pasan al **banco de tiempo**. Si faltan días sin datos
+   del reloj (p. ej. el archivo se exportó antes de fin de mes), CCB te avisa y puedes cerrar
+   sin esos días. Un periodo cerrado se puede **reabrir**.
+2. **Reportes:** vista previa y botones **PDF** o **Excel** por destinatario (según la ficha).
+   R1 Resumen · R2 Detalle por colaborador · R3 Prenómina · R4 Banco de tiempo.
+3. Envíalos por correo o WhatsApp y marca **Enviado al cliente**.
+
+### Banco de tiempo
+En **Colaboradores**, haz clic en la columna **Banco** de una persona para ver sus
+movimientos y **descontar** el tiempo libre que tome.
+
+## Cómo calcula CCB
+
+- **Horas netas** = salida − entrada − descanso no checado del horario. Si la persona checó
+  cuatro veces (salida y regreso de comida), se suman los tramos.
+- **Retardo:** entrada después de la hora de inicio **más la tolerancia**. Cuando hay retardo,
+  se cuentan **todos** los minutos desde la hora de inicio.
+- **Horas extra:** minutos después de la hora de salida, si llegan al mínimo de la ficha.
+- **Falta:** día laborable sin marcajes. Antes de la fecha de ingreso o en días sin datos del
+  reloj **no** cuenta como falta.
+- **Doble marcaje:** dos marcajes muy cercanos (10 min por defecto) cuentan como uno.
+- **Prenómina:** sueldo del periodo (proporcional si entró o salió a la mitad) − faltas
+  injustificadas × salario diario (sueldo ÷ 15 quincenal, ÷ 30 mensual) + horas extra (si se
+  pagan) + festivo trabajado + bonos. **Antes de ISR/IMSS.** El día de descanso nunca se
+  descuenta.
+
+## Respaldos y problemas
+
+- CCB respalda **al cerrar la app** y **una vez al día**, y conserva los últimos 30.
+- **Restaurar:** Ajustes → Respaldos → Restaurar un respaldo… Antes de restaurar se guarda una
+  copia de tus datos actuales.
+- **Algo no funciona:** Ajustes → **Exportar diagnóstico** y envíalo al desarrollador. Incluye
+  la versión y el registro técnico, sin nombres ni sueldos.
