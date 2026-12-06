@@ -58,14 +58,18 @@ Guarda con **Guardar ficha** (barra de abajo).
 ### 2. Importar el archivo del reloj
 1. En el reloj: exporta **"Todos los informes"** a la USB.
 2. En CCB: **Importar archivo del reloj → Elegir archivo…**
-3. Revisa la vista previa:
+3. Elige **de qué reloj es el archivo**. Si el cliente tiene más de una sucursal (un reloj en
+   cada una), cada reloj numera a su gente desde 1, así que el ID 1 de una sucursal **no es** el
+   ID 1 de otra. CCB sugiere el reloj cuando los IDs y nombres coinciden; si es de otra sucursal,
+   elige **+ Reloj nuevo…** y ponle nombre. Los relojes se pueden renombrar en **Colaboradores**.
+4. Revisa la vista previa:
    - El periodo del archivo y cuántos marcajes son **nuevos**. Si importas un archivo que se
      traslapa con otro, los repetidos se ignoran.
    - Cada **ID del reloj** con su colaborador. Para los IDs nuevos, CCB propone crearlos: pon
      la **fecha de ingreso** de quien entró en este periodo y marca **Exento** a quien no
      checa (el gerente, por ejemplo).
    - **Hora del reloj:** si el reloj estaba adelantado 5 minutos, pon −5.
-4. **Importar.** El archivo original se guarda tal cual (puedes descargarlo después).
+5. **Importar.** El archivo original se guarda tal cual (puedes descargarlo después).
 
 Después, en **Colaboradores**, completa el **sueldo** de cada persona (por periodo: quincenal
 si el cliente paga quincenal).
