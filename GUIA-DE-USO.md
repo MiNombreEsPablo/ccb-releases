@@ -68,6 +68,10 @@ Guarda con **Guardar ficha** (barra de abajo).
    - Cada **ID del reloj** con su colaborador. Para los IDs nuevos, CCB propone crearlos: pon
      la **fecha de ingreso** de quien entró en este periodo y marca **Exento** a quien no
      checa (el gerente, por ejemplo).
+   - **Una persona en varias sucursales:** en el segundo reloj elige **Es <nombre>** junto a su
+     ID (CCB lo sugiere cuando el nombre coincide). Queda como una sola persona con un ID en
+     cada reloj. Los días con marcajes en dos relojes se marcan como **incompletos** para que
+     los revises y los resuelvas con un ajuste.
    - **Hora del reloj:** si el reloj estaba adelantado 5 minutos, pon −5.
 5. **Importar.** El archivo original se guarda tal cual (puedes descargarlo después).
 
@@ -93,6 +97,9 @@ si el cliente paga quincenal).
    sin esos días. Un periodo cerrado se puede **reabrir**.
 2. **Reportes:** vista previa y botones **PDF** o **Excel** por destinatario (según la ficha).
    R1 Resumen · R2 Detalle por colaborador · R3 Prenómina · R4 Banco de tiempo.
+   Elige el **alcance**: toda la empresa (agrupada por sucursal), una **sucursal** (solo horas y
+   asistencia en ese reloj; sin pago, porque el pago es de la persona) o un **colaborador**
+   (todas sus sucursales, un solo pago y un solo banco de tiempo).
 3. Envíalos por correo o WhatsApp y marca **Enviado al cliente**.
 
 ### Banco de tiempo
