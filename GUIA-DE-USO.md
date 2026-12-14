@@ -22,7 +22,7 @@ una copia de tus datos en la carpeta de respaldos que elijas.
 2. **Ajustes → Consultor:** tu nombre como aparecerá en los reportes y tus categorías no
    facturables (administración, traslados, ventas…).
 
-Usa **← Volver** debajo de la barra del cronómetro para regresar a la pantalla anterior de CCB.
+Usa las flechas a la izquierda del cronómetro para **volver** o **avanzar** por tu historial de pantallas.
 Por ejemplo, desde un periodo puedes volver a la pestaña del cliente desde la que lo abriste.
 
 ## Tu tiempo
