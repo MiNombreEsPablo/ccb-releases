@@ -81,6 +81,20 @@ Guarda con **Guardar ficha** (barra de abajo).
 Después, en **Colaboradores**, completa el **sueldo** de cada persona (por periodo: quincenal
 si el cliente paga quincenal).
 
+En **Clientes → Colaboradores**, haz clic derecho sobre el nombre de una persona.
+
+- **Abrir** muestra su asistencia por periodo, los marcajes registrados por fecha y sucursal
+  y los movimientos de su banco de tiempo. Los resultados de un periodo cerrado se conservan
+  tal como quedaron al cerrarlo.
+- **Archivar** la oculta de la lista principal y conserva su ficha y su historial. En
+  **Ver archivados**, haz clic derecho en su nombre y elige **Restaurar** para volver a mostrarla.
+  El estado de archivo se guarda como parte de la base local y se incluye en sus respaldos.
+  La fecha de baja sigue determinando hasta cuándo cuenta para asistencia.
+- **Eliminar** aparece en el mismo menú y al final de **Editar**. En la confirmación, puedes
+  elegir **Cancelar** o **Archivar**. **Aceptar** elimina permanentemente la ficha y solo se
+  habilita si no tiene marcajes, ajustes, movimientos del banco de tiempo ni resultados en
+  un periodo cerrado.
+
 ### 3. Revisar el periodo
 **Asistencia → (periodo)**:
 - **Días incompletos por resolver:** a alguien le falta la entrada o la salida. Revisa (en
