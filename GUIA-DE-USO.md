@@ -76,7 +76,9 @@ Guarda con **Guardar ficha** (barra de abajo).
      cada reloj. Los días con marcajes en dos relojes se marcan como **incompletos** para que
      los revises y los resuelvas con un ajuste.
    - **Hora del reloj:** si el reloj estaba adelantado 5 minutos, pon −5.
-5. **Importar.** El archivo original se guarda tal cual (puedes descargarlo después).
+5. **Importar.** CCB guarda una copia descargable del archivo del reloj. Si después eliminas
+   a un colaborador incluido, CCB la reemplaza por un Excel depurado con los registros de
+   asistencia de los demás.
 
 Después, en **Colaboradores**, completa el **sueldo** de cada persona (por periodo: quincenal
 si el cliente paga quincenal).
@@ -96,16 +98,18 @@ conserva los periodos ya cerrados.
 En **Clientes → Colaboradores**, haz clic derecho sobre el nombre de una persona.
 
 - **Abrir** muestra su asistencia por periodo, los marcajes registrados por fecha y sucursal
-  y los movimientos de su banco de tiempo. Los resultados de un periodo cerrado se conservan
-  tal como quedaron al cerrarlo.
+  y los movimientos de su banco de tiempo. Para un periodo cerrado, CCB muestra el resultado guardado.
 - **Archivar** la oculta de la lista principal y conserva su ficha y su historial. En
   **Ver archivados**, haz clic derecho en su nombre y elige **Restaurar** para volver a mostrarla.
   El estado de archivo se guarda como parte de la base local y se incluye en sus respaldos.
   La fecha de baja sigue determinando hasta cuándo cuenta para asistencia.
 - **Eliminar** aparece en el mismo menú y al final de **Editar**. En la confirmación, puedes
-  elegir **Cancelar** o **Archivar**. **Aceptar** elimina permanentemente la ficha y solo se
-  habilita si no tiene marcajes, ajustes, movimientos del banco de tiempo ni resultados en
-  un periodo cerrado.
+  elegir **Cancelar** o **Archivar**. **Aceptar** elimina permanentemente la ficha y sus
+  marcajes, ajustes y movimientos del banco de tiempo. CCB localiza los marcajes por reloj e
+  ID dentro del cliente, depura las copias de Excel afectadas y recalcula los totales de los
+  cierres en los que figuraba la ficha. CCB conserva el resultado individual de cada uno de los
+  demás colaboradores. Los archivos descargados, los respaldos previos y el reloj se gestionan
+  por separado.
 
 ### 3. Revisar el periodo
 **Asistencia → (periodo)**:
