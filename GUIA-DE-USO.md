@@ -81,6 +81,18 @@ Guarda con **Guardar ficha** (barra de abajo).
 Después, en **Colaboradores**, completa el **sueldo** de cada persona (por periodo: quincenal
 si el cliente paga quincenal).
 
+En **Editar → Horario de trabajo**, puedes usar el horario del cliente o definir uno para
+esa persona. Elige **Horario individual semanal** para repetir la misma semana. Con
+**Rotación por día**, arma una secuencia de turnos y descansos. Con **Rotación por semana**
+puedes armar varias semanas de siete días. El ciclo comienza en la fecha de **Vigente desde**.
+
+En un **turno flexible**, indica la ventana de entrada, la meta de horas netas y el descanso.
+Se considera retardo una entrada posterior al fin de la ventana. El historial muestra la meta,
+el tiempo faltante y la salida prevista cuando corresponde. Si el cliente descuenta minutos de
+retardo, CCB limita el descuento del turno flexible a los minutos que faltan para cumplir su meta.
+Guarda los turnos dentro del mismo día. CCB aplica cada cambio desde su fecha de vigencia y
+conserva los periodos ya cerrados.
+
 En **Clientes → Colaboradores**, haz clic derecho sobre el nombre de una persona.
 
 - **Abrir** muestra su asistencia por periodo, los marcajes registrados por fecha y sucursal
