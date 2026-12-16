@@ -39,6 +39,14 @@ Por ejemplo, desde un periodo puedes volver a la pestaña del cliente desde la q
 Los proyectos se crean en **Clientes → (cliente) → Proyectos**, con su honorario fijo y su
 moneda (MXN o CLP).
 
+## Eliminar un cliente
+
+En **Clientes**, abre la ficha y entra a **Resumen** o **Datos**, según el tipo de cliente.
+Pulsa **Eliminar cliente…** y confirma en la ventana que muestra el nombre de la empresa.
+El borrado es permanente. Incluye la ficha y sus colaboradores activos y archivados, el historial
+de horarios, los relojes, las importaciones, los marcajes, los ajustes, el banco de tiempo, los
+cierres, los proyectos y las horas registradas en ellos. La recuperación requiere un respaldo anterior.
+
 ## Asistencia de un cliente
 
 ### 1. Alta del cliente y ficha de reglas
@@ -117,9 +125,10 @@ En **Clientes → Colaboradores**, haz clic derecho sobre el nombre de una perso
   cámaras, por ejemplo) y pulsa **Resolver**: fijar la salida, contar el día completo, falta
   justificada o injustificada… **Todo ajuste necesita un motivo**, y puedes adjuntar
   evidencia. Queda registrado en el reporte.
-- **Colaboradores:** haz clic en una persona para ver su calendario, con marcajes, horas netas,
-  retardos y estado de cada día. **Ajustar** sirve para corregir cualquier día. Un ajuste se
-  puede **deshacer**.
+- En **Colaboradores**, haz clic izquierdo en el nombre para abrir su historial en el periodo
+  que estás consultando. Pulsa otra celda de la fila para ver el calendario diario, con marcajes,
+  horas netas, retardos y estado de cada día. En un periodo abierto, usa **Ajustar** para corregir
+  un día o **Deshacer** para revertir un ajuste.
 - **Prenómina y bonos:** cada concepto con su cantidad, tarifa y base; quién gana cada bono y
   por qué no ("✗ Retardos: 2 > 0").
 
