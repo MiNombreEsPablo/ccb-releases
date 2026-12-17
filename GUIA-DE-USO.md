@@ -41,8 +41,9 @@ moneda (MXN o CLP).
 
 ## Menú de la tarjeta del cliente
 
-En **Clientes**, pasa el cursor sobre la tarjeta o llega a ella con el teclado.
-Abre **⋯** en la esquina superior derecha.
+En **Clientes**, haz clic derecho sobre la tarjeta. El menú se abre junto al cursor.
+También puedes pasar el cursor sobre la tarjeta o llegar a ella con el teclado y
+abrir **⋯** en la esquina superior derecha.
 
 - **Abrir** entra en la ficha del cliente.
 - **Editar…** permite cambiar el nombre, el RFC o RUT y las notas.
@@ -53,7 +54,7 @@ Abre **⋯** en la esquina superior derecha.
 
 ## Eliminar un cliente
 
-En el menú **⋯** de la tarjeta, elige **Eliminar cliente…**.
+En el menú de la tarjeta, elige **Eliminar cliente…**.
 Confirma en la ventana que muestra el nombre de la empresa.
 El borrado es permanente. Incluye la ficha y sus colaboradores activos y archivados, el historial
 de horarios, los relojes, las importaciones, los marcajes, los ajustes, el banco de tiempo, los
