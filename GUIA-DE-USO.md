@@ -39,10 +39,22 @@ Por ejemplo, desde un periodo puedes volver a la pestaña del cliente desde la q
 Los proyectos se crean en **Clientes → (cliente) → Proyectos**, con su honorario fijo y su
 moneda (MXN o CLP).
 
+## Menú de la tarjeta del cliente
+
+En **Clientes**, pasa el cursor sobre la tarjeta o llega a ella con el teclado.
+Abre **⋯** en la esquina superior derecha.
+
+- **Abrir** entra en la ficha del cliente.
+- **Editar…** permite cambiar el nombre, el RFC o RUT y las notas.
+- **Fijar** pone el cliente al principio de la lista con una chincheta. El último que fijes
+  aparece primero. **Desfijar** devuelve el cliente al orden alfabético.
+- **Archivar** oculta la ficha de la lista principal. Activa **Ver archivados** para verla
+  y elige **Restaurar** en su menú para devolverla a la lista principal.
+
 ## Eliminar un cliente
 
-En **Clientes**, abre la ficha y entra a **Resumen** o **Datos**, según el tipo de cliente.
-Pulsa **Eliminar cliente…** y confirma en la ventana que muestra el nombre de la empresa.
+En el menú **⋯** de la tarjeta, elige **Eliminar cliente…**.
+Confirma en la ventana que muestra el nombre de la empresa.
 El borrado es permanente. Incluye la ficha y sus colaboradores activos y archivados, el historial
 de horarios, los relojes, las importaciones, los marcajes, los ajustes, el banco de tiempo, los
 cierres, los proyectos y las horas registradas en ellos. La recuperación requiere un respaldo anterior.
@@ -166,6 +178,9 @@ movimientos y **descontar** el tiempo libre que tome.
 ## Respaldos y problemas
 
 - CCB respalda **al cerrar la app** y **una vez al día**, y conserva los últimos 30.
+- En **Ajustes → Soporte y actualizaciones**, **Abrir carpeta de datos** abre el lugar donde CCB
+  guarda la base en uso. En instalaciones nuevas de Windows, CCB crea el archivo
+  `%LOCALAPPDATA%\CCB RH\Datos\ccb.sqlite` al iniciar. Si ya usabas CCB, tu base sigue en su carpeta.
 - **Restaurar:** Ajustes → Respaldos → Restaurar un respaldo… Antes de restaurar se guarda una
   copia de tus datos actuales.
 - **Algo no funciona:** Ajustes → **Exportar diagnóstico** y envíalo al desarrollador. Incluye
