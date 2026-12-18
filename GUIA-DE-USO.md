@@ -43,14 +43,15 @@ moneda (MXN o CLP).
 
 En **Clientes**, haz clic derecho sobre la tarjeta. El menú se abre junto al cursor.
 También puedes pasar el cursor sobre la tarjeta o llegar a ella con el teclado y
-abrir **⋯** en la esquina superior derecha.
+abrir **⋯** en la esquina superior derecha. Ambos accesos muestran las acciones
+en orden alfabético por su nombre visible.
 
 - **Abrir** entra en la ficha del cliente.
+- **Archivar** oculta la ficha de la lista principal. Activa **Ver archivados** para verla
+  y elige **Restaurar** en su menú para devolverla a la lista principal.
 - **Editar…** permite cambiar el nombre, el RFC o RUT y las notas.
 - **Fijar** pone el cliente al principio de la lista con una chincheta. El último que fijes
   aparece primero. **Desfijar** devuelve el cliente al orden alfabético.
-- **Archivar** oculta la ficha de la lista principal. Activa **Ver archivados** para verla
-  y elige **Restaurar** en su menú para devolverla a la lista principal.
 
 ## Eliminar un cliente
 
@@ -62,19 +63,27 @@ cierres, los proyectos y las horas registradas en ellos. La recuperación requie
 
 ## Vacaciones por colaborador
 
-En **Clientes → Cliente → Colaboradores**, haz clic derecho en el nombre y elige
-**Editar colaborador → Vacaciones**. También puedes entrar desde **Editar** en la fila.
+En **Clientes → Cliente → Colaboradores**, haz clic derecho en el nombre y elige **Abrir**.
+La pestaña **Vacaciones** aparece junto a **Asistencia**, **Marcajes** y **Banco de tiempo**.
+También está en **Editar colaborador** y en el botón **Editar** de la fila.
 
 - **Periodo y saldo inicial.** Elige o crea un periodo, captura los días disponibles al inicio y consulta
   los días programados y tomados en esa ficha. CCB recuerda el periodo seleccionado para cada persona
   incluso al reabrir la aplicación. Para México muestra el mínimo de referencia y el plazo para conceder
   las vacaciones de los periodos por aniversario. [Ley Federal del Trabajo, arts. 76 a 81](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf#page=24)
-- **Registrar.** Elige el rango con los calendarios de inicio y fin. Por cada jornada puedes elegir
-  día completo, medio día o un tramo con inicio y fin. **Revisar cargo** muestra lo que se apartará
-  por periodo según el horario vigente de cada fecha. Los descansos y festivos que marca CCB tienen cargo cero.
-- **Programar, tomar y cancelar.** Programar aparta los días. **Marcar tomadas** los mueve a días tomados
-  con el cargo que confirmaste. **Cancelar reserva** devuelve los días al disponible. Si falta saldo en un
-  periodo, captura su saldo inicial o usa **Ajustar saldo con motivo** antes de volver a revisar el cargo.
+- **Eliminar un periodo.** Haz clic derecho en el periodo seleccionado o abre **⋯** a su lado.
+  Elige **Eliminar periodo…** y confirma las fechas y el saldo inicial que se va a eliminar.
+  La acción está disponible en periodos manuales sin reservas ni ajustes registrados.
+- **Registrar.** Elige **Programar** o **Ya tomadas** y selecciona las fechas de inicio y fin.
+  Por jornada puedes elegir día completo, medio día o un tramo con inicio y fin. **Revisar cargo**
+  muestra cuánto corresponde a cada periodo según el horario vigente de cada fecha. Los descansos
+  y festivos que marca CCB tienen cargo cero.
+- **Ya tomadas.** Para vacaciones que ocurrieron hasta hoy, elige **Registrar como tomadas** después
+  de revisar el cargo. CCB descuenta el saldo y guarda el movimiento en **Tomadas**.
+- **Programadas.** **Programar vacaciones** aparta los días. **Marcar tomadas** los mueve a días tomados
+  con el cargo que confirmaste. **Cancelar reserva** devuelve los días al disponible.
+- **Saldo insuficiente.** Captura el saldo inicial del periodo correspondiente o usa
+  **Ajustar saldo con motivo** antes de volver a revisar el cargo.
 - En **Nuevo cliente** y **Editar cliente**, debajo del **RFC/RUT**, elige cómo cargar las vacaciones que
   cruzan el aniversario. **Repartir entre periodos** es la opción inicial. **Cargar al periodo elegido**
   concentra el cargo en el periodo seleccionado.
@@ -138,9 +147,11 @@ Guarda los turnos dentro del mismo día. CCB aplica cada cambio desde su fecha d
 conserva los periodos ya cerrados.
 
 En **Clientes → Colaboradores**, haz clic derecho sobre el nombre de una persona.
+El menú presenta las acciones en orden alfabético por su nombre visible.
 
-- **Abrir** muestra su asistencia por periodo, los marcajes registrados por fecha y sucursal
-  y los movimientos de su banco de tiempo. Para un periodo cerrado, CCB muestra el resultado guardado.
+- **Abrir** muestra su asistencia por periodo, los marcajes por fecha y sucursal, los movimientos
+  de su banco de tiempo y sus vacaciones. Para un periodo de asistencia cerrado, CCB muestra
+  el resultado guardado.
 - **Archivar** la oculta de la lista principal y conserva su ficha y su historial. En
   **Ver archivados**, haz clic derecho en su nombre y elige **Restaurar** para volver a mostrarla.
   El estado de archivo se guarda como parte de la base local y se incluye en sus respaldos.
