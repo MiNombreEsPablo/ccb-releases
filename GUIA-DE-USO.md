@@ -57,8 +57,29 @@ abrir **⋯** en la esquina superior derecha.
 En el menú de la tarjeta, elige **Eliminar cliente…**.
 Confirma en la ventana que muestra el nombre de la empresa.
 El borrado es permanente. Incluye la ficha y sus colaboradores activos y archivados, el historial
-de horarios, los relojes, las importaciones, los marcajes, los ajustes, el banco de tiempo, los
+de horarios, las vacaciones y sus ajustes, los relojes, las importaciones, los marcajes, los ajustes, el banco de tiempo, los
 cierres, los proyectos y las horas registradas en ellos. La recuperación requiere un respaldo anterior.
+
+## Vacaciones por colaborador
+
+En **Clientes → Cliente → Colaboradores**, haz clic derecho en el nombre y elige
+**Editar colaborador → Vacaciones**. También puedes entrar desde **Editar** en la fila.
+
+- **Periodo y saldo inicial.** Elige o crea un periodo, captura los días disponibles al inicio y consulta
+  los días programados y tomados en esa ficha. CCB recuerda el periodo seleccionado para cada persona
+  incluso al reabrir la aplicación. Para México muestra el mínimo de referencia y el plazo para conceder
+  las vacaciones de los periodos por aniversario. [Ley Federal del Trabajo, arts. 76 a 81](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf#page=24)
+- **Registrar.** Elige el rango con los calendarios de inicio y fin. Por cada jornada puedes elegir
+  día completo, medio día o un tramo con inicio y fin. **Revisar cargo** muestra lo que se apartará
+  por periodo según el horario vigente de cada fecha. Los descansos y festivos que marca CCB tienen cargo cero.
+- **Programar, tomar y cancelar.** Programar aparta los días. **Marcar tomadas** los mueve a días tomados
+  con el cargo que confirmaste. **Cancelar reserva** devuelve los días al disponible. Si falta saldo en un
+  periodo, captura su saldo inicial o usa **Ajustar saldo con motivo** antes de volver a revisar el cargo.
+- En **Nuevo cliente** y **Editar cliente**, debajo del **RFC/RUT**, elige cómo cargar las vacaciones que
+  cruzan el aniversario. **Repartir entre periodos** es la opción inicial. **Cargar al periodo elegido**
+  concentra el cargo en el periodo seleccionado.
+- Los movimientos se guardan con la ficha en la base local. Archivar conserva el historial. La eliminación
+  definitiva del colaborador o del cliente elimina también los periodos, saldos y movimientos asociados.
 
 ## Asistencia de un cliente
 
