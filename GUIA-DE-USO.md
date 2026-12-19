@@ -74,19 +74,23 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
 - **Eliminar un periodo.** Haz clic derecho en el periodo seleccionado o abre **⋯** a su lado.
   Elige **Eliminar periodo…** y confirma las fechas y el saldo inicial que se va a eliminar.
   La acción está disponible en periodos manuales sin reservas ni ajustes registrados.
-- **Registrar.** Elige **Programar** o **Ya tomadas** y selecciona las fechas de inicio y fin.
-  Por jornada puedes elegir día completo, medio día o un tramo con inicio y fin. **Revisar cargo**
-  muestra cuánto corresponde a cada periodo según el horario vigente de cada fecha. Los descansos
-  y festivos que marca CCB tienen cargo cero.
-- **Ya tomadas.** Para vacaciones que ocurrieron hasta hoy, elige **Registrar como tomadas** después
-  de revisar el cargo. CCB descuenta el saldo y guarda el movimiento en **Tomadas**.
+- **Registrar vacaciones.** En **Calendario** elige un día o el inicio y el fin de un rango, y pulsa
+  **Continuar**. En **Detalle** elige **Programar** o **Ya tomadas**. Cada día con jornada admite día
+  completo, medio día o un tramo con hora de inicio y fin. Los descansos y festivos marcados por CCB
+  quedan sin cargo. Pulsa **Continuar** para ver la **Confirmación** con fechas, periodos, cargo y
+  saldo disponible antes y después de guardar.
+- **Ya tomadas.** Si ocurrieron hasta hoy, confirma con **Registrar como tomadas**. El movimiento se
+  guarda en **Tomadas** y se descuenta del saldo del periodo que corresponde a la fecha.
 - **Programadas.** **Programar vacaciones** aparta los días. **Marcar tomadas** los mueve a días tomados
   con el cargo que confirmaste. **Cancelar reserva** devuelve los días al disponible.
-- **Saldo insuficiente.** Captura el saldo inicial del periodo correspondiente o usa
-  **Ajustar saldo con motivo** antes de volver a revisar el cargo.
-- En **Nuevo cliente** y **Editar cliente**, debajo del **RFC/RUT**, elige cómo cargar las vacaciones que
-  cruzan el aniversario. **Repartir entre periodos** es la opción inicial. **Cargar al periodo elegido**
-  concentra el cargo en el periodo seleccionado.
+- **Periodo de descuento.** Si los días con cargo corresponden a un solo periodo, CCB lo asigna
+  automáticamente según las fechas. Si corresponden a varios, aplica la regla de **Nuevo cliente** o
+  **Editar cliente**, debajo de **RFC/RUT**. **Repartir entre periodos** asigna cada jornada al suyo.
+  **Cargar al periodo elegido** te pide elegir en **Detalle** entre los periodos de esas fechas.
+  Si una jornada queda fuera de los periodos disponibles, crea uno que cubra la fecha indicada.
+- **Saldo pendiente o insuficiente.** Desde **Confirmación**, selecciona **Capturar saldo inicial** o
+  **Ajustar saldo con motivo** en el periodo indicado. Al guardar el saldo se actualiza el cargo y se
+  conservan las fechas y las jornadas del registro.
 - Los movimientos se guardan con la ficha en la base local. Archivar conserva el historial. La eliminación
   definitiva del colaborador o del cliente elimina también los periodos, saldos y movimientos asociados.
 
