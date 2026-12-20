@@ -74,8 +74,9 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
 - **Eliminar un periodo.** Haz clic derecho en el periodo seleccionado o abre **⋯** a su lado.
   Elige **Eliminar periodo…** y confirma las fechas y el saldo inicial que se va a eliminar.
   La acción está disponible en periodos manuales sin reservas ni ajustes registrados.
-- **Registrar vacaciones.** En **Calendario** elige un día o el inicio y el fin de un rango, y pulsa
-  **Continuar**. En **Detalle** elige **Programar** o **Ya tomadas**. Cada día con jornada admite día
+- **Registrar vacaciones.** En **Calendario** elige las fechas en la cuadrícula o escríbelas arriba en
+  **Inicio** y **Fin** con formato **DD/MM/AAAA**. Si solo indicas **Inicio**, se selecciona un día.
+  Pulsa **Continuar** y en **Detalle** elige **Programar** o **Ya tomadas**. Cada día con jornada admite día
   completo, medio día o un tramo con hora de inicio y fin. Los descansos y festivos marcados por CCB
   quedan sin cargo. Pulsa **Continuar** para ver la **Confirmación** con fechas, periodos, cargo y
   saldo disponible antes y después de guardar.
@@ -91,6 +92,11 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
 - **Saldo pendiente o insuficiente.** Desde **Confirmación**, selecciona **Capturar saldo inicial** o
   **Ajustar saldo con motivo** en el periodo indicado. Al guardar el saldo se actualiza el cargo y se
   conservan las fechas y las jornadas del registro.
+- **Reporte individual en PDF.** En la pestaña **Vacaciones** de un colaborador, selecciona el periodo
+  y pulsa **Reporte de vacaciones**. El PDF incluye su saldo, los ajustes y las fechas y horas de los movimientos.
+- **Reporte del cliente en Excel.** En **Cliente → Colaboradores**, pulsa **Reporte de vacaciones**.
+  El archivo abarca todas las sucursales del cliente y las fichas archivadas. Cada fila muestra el periodo vigente
+  del colaborador a la fecha de corte e indica **Sin periodo vigente** o **Por capturar** cuando corresponda.
 - Los movimientos se guardan con la ficha en la base local. Archivar conserva el historial. La eliminación
   definitiva del colaborador o del cliente elimina también los periodos, saldos y movimientos asociados.
 
