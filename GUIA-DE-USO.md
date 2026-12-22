@@ -63,7 +63,7 @@ cierres, los proyectos y las horas registradas en ellos. La recuperación requie
 
 ## Vacaciones por colaborador
 
-En **Clientes → Cliente → Colaboradores**, haz clic derecho en el nombre y elige **Abrir**.
+En **Clientes → Cliente → Colaboradores**, haz clic izquierdo en el nombre para abrir su historial.
 La pestaña **Vacaciones** aparece junto a **Asistencia**, **Marcajes** y **Banco de tiempo**.
 También está en **Editar colaborador** y en el botón **Editar** de la fila.
 
@@ -144,10 +144,15 @@ Guarda con **Guardar ficha** (barra de abajo).
 Después, en **Colaboradores**, completa el **sueldo** de cada persona (por periodo: quincenal
 si el cliente paga quincenal).
 
-En **Editar → Horario de trabajo**, puedes usar el horario del cliente o definir uno para
-esa persona. Elige **Horario individual semanal** para repetir la misma semana. Con
+En **Editar → Horario de trabajo**, elige **Horario fijo individual** para configurar una semana
+que se repite. Captura el **Horario base** y usa las casillas para marcar los días laborables.
+Edita la entrada, la salida o el descanso de cualquier día en su fila. Por ejemplo, el sábado
+puede tener su propia jornada. Los días que usan el horario base se actualizan al editarlo.
+
+Usa **Horario individual por día** para combinar turnos fijos, flexibles o descansos. Con
 **Rotación por día**, arma una secuencia de turnos y descansos. Con **Rotación por semana**
 puedes armar varias semanas de siete días. El ciclo comienza en la fecha de **Vigente desde**.
+Si la vigencia cruza un periodo cerrado, el aviso aparece junto a la fecha para que puedas corregirla.
 
 En un **turno flexible**, indica la ventana de entrada, la meta de horas netas y el descanso.
 Se considera retardo una entrada posterior al fin de la ventana. El historial muestra la meta,
@@ -156,8 +161,8 @@ retardo, CCB limita el descuento del turno flexible a los minutos que faltan par
 Guarda los turnos dentro del mismo día. CCB aplica cada cambio desde su fecha de vigencia y
 conserva los periodos ya cerrados.
 
-En **Clientes → Colaboradores**, haz clic derecho sobre el nombre de una persona.
-El menú presenta las acciones en orden alfabético por su nombre visible.
+En **Clientes → Colaboradores**, haz clic izquierdo en el nombre para abrir el historial. Usa el
+clic derecho para ver el menú, con las acciones en orden alfabético por su nombre visible.
 
 - **Abrir** muestra su asistencia por periodo, los marcajes por fecha y sucursal, los movimientos
   de su banco de tiempo y sus vacaciones. Para un periodo de asistencia cerrado, CCB muestra
@@ -188,7 +193,8 @@ El menú presenta las acciones en orden alfabético por su nombre visible.
   por qué no ("✗ Retardos: 2 > 0").
 
 ### 4. Cerrar y enviar
-1. **Cerrar periodo.** Para cerrar no debe quedar ningún día incompleto. Al cerrar, los números
+1. **Cerrar periodo.** Si quedan días incompletos, **Continuar más tarde** vuelve a Asistencia
+   con el periodo abierto y conserva los ajustes guardados. Al cerrar un periodo listo, los números
    se **congelan** y las horas extra pasan al **banco de tiempo**. Si faltan días sin datos
    del reloj (p. ej. el archivo se exportó antes de fin de mes), CCB te avisa y puedes cerrar
    sin esos días. Un periodo cerrado se puede **reabrir**.
