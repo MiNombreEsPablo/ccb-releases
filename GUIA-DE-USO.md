@@ -161,6 +161,12 @@ retardo, CCB limita el descuento del turno flexible a los minutos que faltan par
 Guarda los turnos dentro del mismo día. CCB aplica cada cambio desde su fecha de vigencia y
 conserva los periodos ya cerrados.
 
+Para quitar un cambio que ya guardaste, selecciona la fecha en **Vigencias guardadas**, abre **⋯**
+y elige **Eliminar vigencia**. La confirmación indica qué horario se usará en los periodos abiertos.
+La fecha anterior vuelve a aplicar hasta la siguiente vigencia, si existe. Si era la primera, se usa el
+horario base anterior del colaborador o del cliente. Los reportes cerrados conservan sus cifras, también
+cuando vuelves a generarlos por sucursal.
+
 En **Clientes → Colaboradores**, haz clic izquierdo en el nombre para abrir el historial. Usa el
 clic derecho para ver el menú, con las acciones en orden alfabético por su nombre visible.
 
