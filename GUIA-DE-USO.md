@@ -100,6 +100,50 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
 - Los movimientos se guardan con la ficha en la base local. Archivar conserva el historial. La eliminación
   definitiva del colaborador o del cliente elimina también los periodos, saldos y movimientos asociados.
 
+## Pendientes de un cliente
+
+En **Clientes → [cliente] → Pendientes**, elige **Todas** las sucursales o una en particular.
+El selector **Periodo de asistencia** abre el periodo con datos más reciente que sigue abierto y
+permite revisar los demás. Usa **Resolver** para abrir el ajuste de un día incompleto y
+**Abrir periodo** para revisar o cerrar el periodo.
+
+Las vacaciones aparecen por confirmar cuando ya pasó su fecha de fin y la reserva sigue programada.
+**Revisar reserva** abre la ficha en Vacaciones, desde donde puedes marcarla como tomada o cancelarla.
+
+Los periodos y los casos que corresponden a varias sucursales o que no tienen una identificada
+aparecen una vez en **General del cliente**. Ese bloque es visible con cualquier filtro. Un aviso
+se retira al guardar su resolución, cerrar el periodo o actualizar la reserva.
+
+## Calendario de ausencias
+
+En **Clientes → [cliente] → Calendario**, consulta la semana de lunes a domingo. Usa las flechas
+para cambiar de semana y **Esta semana** para regresar. El filtro **Sucursal** muestra todas las
+sucursales o la que elijas. Un colaborador vinculado a varias aparece una sola vez en la vista
+conjunta y está disponible en el filtro de cada sucursal vinculada.
+
+Cada fila muestra las vacaciones programadas y tomadas, los permisos y las incapacidades. El
+calendario indica los descansos según el horario vigente en cada fecha. Pulsa una ausencia para
+abrir la pestaña correspondiente del colaborador.
+
+## Permisos e incapacidades
+
+En **Colaboradores → Abrir → Permisos e incapacidades** elige **Registrar ausencia**. También
+puedes empezar desde **Asistencia**. Los permisos se registran por días o por horas y las
+incapacidades por días. Elige **Con goce** o **Sin goce** y escribe el motivo. Puedes adjuntar el
+comprobante en ese momento o añadirlo después desde **Editar**.
+
+CCB guarda el rango completo de la constancia. Si va de viernes a lunes y el domingo es descanso,
+el historial conserva las cuatro fechas. Asistencia justifica únicamente las jornadas que estaban
+programadas, incluidas las horas indicadas dentro de la jornada cuando el permiso es por horas.
+La justificación aparece en verde, separada de las horas trabajadas. Para **Sin goce**, el descuento
+se calcula en proporción a la jornada de cada fecha en la prenómina del periodo abierto.
+
+Si el rango cruza un periodo cerrado, los resultados ya guardados se conservan. Las fechas del
+periodo abierto sí se aplican a Asistencia y prenómina. El PDF y el Excel de detalle de asistencia
+muestran el tipo y la duración en cada fecha. El motivo y el comprobante se consultan en la ficha.
+Usa **Versiones** para recuperar la información anterior a una edición o cancelación. Los
+comprobantes quedan en la base de datos local y se pueden guardar como copia desde esa sección.
+
 ## Asistencia de un cliente
 
 ### 1. Alta del cliente y ficha de reglas
@@ -145,14 +189,17 @@ Después, en **Colaboradores**, completa el **sueldo** de cada persona (por peri
 si el cliente paga quincenal).
 
 En **Editar → Horario de trabajo**, elige **Horario fijo individual** para configurar una semana
-que se repite. Captura el **Horario base** y usa las casillas para marcar los días laborables.
-Edita la entrada, la salida o el descanso de cualquier día en su fila. Por ejemplo, el sábado
-puede tener su propia jornada. Los días que usan el horario base se actualizan al editarlo.
+que se repite. Usa las casillas para marcar los días laborables. Cuando cambias la entrada,
+la salida o el descanso del **Horario base**, ese campo se actualiza en cada día laborable.
+Puedes ajustar cualquier día en su propia fila. Por ejemplo, pon una salida distinta el sábado.
 
 Usa **Horario individual por día** para combinar turnos fijos, flexibles o descansos. Con
 **Rotación por día**, arma una secuencia de turnos y descansos. Con **Rotación por semana**
 puedes armar varias semanas de siete días. El ciclo comienza en la fecha de **Vigente desde**.
-Si la vigencia cruza un periodo cerrado, el aviso aparece junto a la fecha para que puedas corregirla.
+
+Al abrir la ficha, CCB selecciona la vigencia actual y muestra su fecha en **Horario de trabajo**.
+Puedes elegir otra vigencia guardada o indicar otra fecha en **Vigente desde** para guardar un cambio.
+Si la fecha cruza un periodo cerrado, el aviso aparece junto a la fecha para que puedas corregirla.
 
 En un **turno flexible**, indica la ventana de entrada, la meta de horas netas y el descanso.
 Se considera retardo una entrada posterior al fin de la ventana. El historial muestra la meta,
