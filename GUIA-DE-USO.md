@@ -125,6 +125,23 @@ Cada fila muestra las vacaciones programadas y tomadas, los permisos y las incap
 calendario indica los descansos según el horario vigente en cada fecha. Pulsa una ausencia para
 abrir la pestaña correspondiente del colaborador.
 
+### Programar vacaciones por sucursal
+
+En **Calendario**, pulsa **Programar vacaciones por sucursal**. Elige la sucursal, el inicio, el fin
+y el tratamiento del saldo. La lista muestra las jornadas de cada persona y el cargo previsto. Si
+una persona trabaja en varias sucursales, márcala expresamente para incluirla.
+
+- **Cargar al saldo** aparta los días laborables de los periodos correspondientes. Si la regla del
+  cliente permite elegir un solo periodo cuando el rango cruza dos, selecciónalo en la fila de esa
+  persona. El saldo insuficiente se indica antes de programar.
+- **Sin cargo al saldo** guarda las jornadas concedidas por la empresa sin utilizar el saldo. Puedes
+  consultar estas reservas en la pestaña **Vacaciones** de cada colaborador.
+
+En Asistencia aparecerá **Vacaciones** en las jornadas programadas de los periodos abiertos. Los
+resultados ya cerrados se conservan. En la ficha del colaborador puedes marcar la reserva como tomada
+o cancelar una que siga programada. La cancelación devuelve el cargo al saldo cuando corresponde y
+retira la justificación de los periodos abiertos.
+
 ## Permisos e incapacidades
 
 En **Colaboradores → Abrir → Permisos e incapacidades** elige **Registrar ausencia**. También
