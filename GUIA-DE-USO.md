@@ -84,6 +84,10 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
   guarda en **Tomadas** y se descuenta del saldo del periodo que corresponde a la fecha.
 - **Programadas.** **Programar vacaciones** aparta los días. **Marcar tomadas** los mueve a días tomados
   con el cargo que confirmaste. **Cancelar reserva** devuelve los días al disponible.
+- **Justificación en Asistencia.** Las vacaciones programadas y tomadas se aplican a las jornadas
+  de periodos abiertos. Un medio día cubre hasta media jornada pendiente. Un tramo por horas usa
+  el horario registrado. Si coincide con un permiso o una incapacidad, se conserva esa justificación
+  en las horas compartidas. Cancelar una reserva retira su justificación de Asistencia en periodos abiertos.
 - **Periodo de descuento.** Si los días con cargo corresponden a un solo periodo, CCB lo asigna
   automáticamente según las fechas. Si corresponden a varios, aplica la regla de **Nuevo cliente** o
   **Editar cliente**, debajo de **RFC/RUT**. **Repartir entre periodos** asigna cada jornada al suyo.
@@ -99,6 +103,15 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
   del colaborador a la fecha de corte e indica **Sin periodo vigente** o **Por capturar** cuando corresponda.
 - Los movimientos se guardan con la ficha en la base local. Archivar conserva el historial. La eliminación
   definitiva del colaborador o del cliente elimina también los periodos, saldos y movimientos asociados.
+
+## Contratos, antigüedad y vacaciones en México
+
+- Desde **Colaboradores**, abre la ficha o entra en **Editar → Contratos**. Captura contratos por tiempo determinado o indeterminado. Desde un contrato con fecha final puedes iniciar una renovación. La antigüedad reconocida se conserva y puede corregirse con motivo. Para registrar la baja efectiva, usa **Editar → Datos**.
+- En **Reglas → Vacaciones**, configura desde qué fecha se usa cada regla, los días por años cumplidos, la prima y si la empresa permite anticipos. CCB muestra la referencia de la [Ley Federal del Trabajo, artículos 76 a 81](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf#page=24). Los saldos iniciales y los ajustes siguen en la ficha del colaborador.
+- Antes del primer aniversario, **Vacaciones** muestra un proporcional estimado por baja. Para permitir que el colaborador disfrute días en ese momento, autorízalos con motivo si la regla de su empresa lo permite. Regístralos en el periodo de anticipadas. En el primer aniversario, captura el saldo inicial completo y CCB descuenta los anticipos registrados de ese periodo.
+- Al indicar la fecha de la baja, CCB muestra los días pendientes de periodos cumplidos y el proporcional del año en curso. Usa días calendario del ciclo de antigüedad, incluido el último día de la relación de trabajo. Descuenta los días tomados con cargo al saldo. Revisa el salario diario, la prima y los periodos por capturar. El total incorpora los saldos iniciales confirmados y el proporcional. Los periodos sin saldo inicial se muestran por confirmar. Después de guardar la baja puedes registrar, desde **Vacaciones**, importes ya pagados por los días pendientes y corregirlos con motivo. Ese registro sirve para la estimación del saldo a liquidar.
+
+Por ejemplo, si una persona cumple seis meses y la regla de su primer año es de 12 días, la parte proporcional ronda los seis días. Si ya disfrutó dos días anticipados, CCB los descuenta del proporcional en una baja previa al primer aniversario. Si continúa, esos días se cargan al saldo del primer aniversario. Las renovaciones por sí solas conservan el cómputo desde la fecha reconocida.
 
 ## Pendientes de un cliente
 
