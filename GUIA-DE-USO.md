@@ -25,6 +25,13 @@ una copia de tus datos en la carpeta de respaldos que elijas.
 Usa las flechas a la izquierda del cronómetro para **volver** o **avanzar** por tu historial de pantallas.
 Por ejemplo, desde un periodo puedes volver a la pestaña del cliente desde la que lo abriste.
 
+## Capturar fechas
+
+Escribe los ocho números del día, mes y año. Si tecleas **14032025**, CCB muestra **14/03/2025**.
+Puedes corregir los dígitos directamente o elegir la fecha en el calendario. Si una fecha opcional
+queda vacía, puedes guardar el formulario. Si la fecha está incompleta, es imposible o queda fuera
+del rango permitido, corrígela antes de guardar.
+
 ## Tu tiempo
 
 - **Cronómetro** (barra de arriba): escribe qué haces, elige el proyecto o la categoría no
@@ -75,7 +82,8 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
   Elige **Eliminar periodo…** y confirma las fechas y el saldo inicial que se va a eliminar.
   La acción está disponible en periodos manuales sin reservas ni ajustes registrados.
 - **Registrar vacaciones.** En **Calendario** elige las fechas en la cuadrícula o escríbelas arriba en
-  **Inicio** y **Fin** con formato **DD/MM/AAAA**. Si solo indicas **Inicio**, se selecciona un día.
+  **Inicio** y **Fin**. Escribe los números y CCB agrega las diagonales. Si solo indicas **Inicio**,
+  se selecciona un día.
   Pulsa **Continuar** y en **Detalle** elige **Programar** o **Ya tomadas**. Cada día con jornada admite día
   completo, medio día o un tramo con hora de inicio y fin. Los descansos y festivos marcados por CCB
   quedan sin cargo. Pulsa **Continuar** para ver la **Confirmación** con fechas, periodos, cargo y
@@ -96,6 +104,13 @@ También está en **Editar colaborador** y en el botón **Editar** de la fila.
 - **Saldo pendiente o insuficiente.** Desde **Confirmación**, selecciona **Capturar saldo inicial** o
   **Ajustar saldo con motivo** en el periodo indicado. Al guardar el saldo se actualiza el cargo y se
   conservan las fechas y las jornadas del registro.
+- **Ajustar saldo con motivo.** Elige **Sumar días** o **Restar días**, escribe la cantidad sin signo
+  y captura el motivo. Antes de guardar, revisa cuánto quedará disponible en el periodo. Si el ajuste
+  dejaría el saldo en negativo, CCB pide corregir la cantidad.
+- **Corregir un ajuste guardado.** En **Historial**, abre **⋯** en el ajuste vigente y elige **Editar ajuste**
+  o **Eliminar ajuste**. Escribe el motivo y confirma el saldo resultante. El historial conserva el
+  movimiento original y muestra la corrección con los valores anterior y nuevo. Al eliminar, se
+  revierte el efecto del ajuste en el saldo del mismo periodo.
 - **Reporte individual en PDF.** En la pestaña **Vacaciones** de un colaborador, selecciona el periodo
   y pulsa **Reporte de vacaciones**. El PDF incluye su saldo, los ajustes y las fechas y horas de los movimientos.
 - **Reporte del cliente en Excel.** En **Cliente → Colaboradores**, pulsa **Reporte de vacaciones**.
@@ -174,11 +189,25 @@ muestran el tipo y la duración en cada fecha. El motivo y el comprobante se con
 Usa **Versiones** para recuperar la información anterior a una edición o cancelación. Los
 comprobantes quedan en la base de datos local y se pueden guardar como copia desde esa sección.
 
+### Salida anticipada autorizada
+
+En **Asistencia**, abre el periodo y el detalle del colaborador. Pulsa **Ajustar** en el día y elige
+**Salida anticipada autorizada** en **Decisión**. La opción aparece en un periodo abierto si el día
+es laborable y hay una salida registrada antes de que termine el turno.
+
+CCB propone el tramo entre la salida y el fin del turno. Ajusta **Desde** y **Hasta**, revisa las
+horas con goce, escribe el motivo y pulsa **Guardar permiso**. Por ejemplo, si la salida se registró
+a las 11:45 y la empresa autorizó salir a partir de las 12:00, captura el permiso de 12:00 al fin del
+turno. El marcaje de las 11:45 queda registrado y los minutos anteriores al permiso se pueden revisar.
+
+El permiso aparece en **Permisos e incapacidades**, donde puedes consultar el motivo, editarlo o
+cancelarlo. También puedes adjuntar evidencia al guardarlo.
+
 ## Asistencia de un cliente
 
 ### 1. Alta del cliente y ficha de reglas
-**Clientes → + Nuevo cliente.** Después llena la **ficha de reglas**, idealmente durante la
-evaluación con la empresa:
+**Clientes → + Nuevo cliente.** Al crear el cliente, vuelves al listado. Abre su tarjeta y entra en
+**Reglas** para llenar la ficha, idealmente durante la evaluación con la empresa.
 
 | Sección | Qué defines |
 |---|---|
@@ -191,7 +220,7 @@ evaluación con la empresa:
 | 7 Bonos | "¿La empresa cuenta con incentivos de cumplimiento de horario?" → reglas (p. ej. 0 retardos → $500) |
 | 8 Reportes | Quién recibe qué (Dirección, Finanzas, Nómina), firma del colaborador y formato |
 
-Guarda con **Guardar ficha** (barra de abajo).
+Pulsa **Guardar ficha** en la barra inferior. Al confirmar el guardado, CCB vuelve al listado de **Clientes**.
 
 ### 2. Importar el archivo del reloj
 1. En el reloj: exporta **"Todos los informes"** a la USB.
@@ -263,15 +292,20 @@ clic derecho para ver el menú, con las acciones en orden alfabético por su nom
   por separado.
 
 ### 3. Revisar el periodo
-**Asistencia → (periodo)**:
-- **Días incompletos por resolver:** a alguien le falta la entrada o la salida. Revisa (en
-  cámaras, por ejemplo) y pulsa **Resolver**: fijar la salida, contar el día completo, falta
-  justificada o injustificada… **Todo ajuste necesita un motivo**, y puedes adjuntar
-  evidencia. Queda registrado en el reporte.
-- En **Colaboradores**, haz clic izquierdo en el nombre para abrir su historial en el periodo
-  que estás consultando. Pulsa otra celda de la fila para ver el calendario diario, con marcajes,
-  horas netas, retardos y estado de cada día. En un periodo abierto, usa **Ajustar** para corregir
-  un día o **Deshacer** para revertir un ajuste.
+**Asistencia → (periodo)**
+
+- En **Días incompletos por resolver**, abre **!** junto a la jornada para ver el diagnóstico. Un
+  marcaje sin pareja indica que se debe revisar si sobra una marca o falta registrar otra. Pulsa
+  **Resolver** para elegir el ajuste.
+- Selecciona la hora que quieres ignorar en el cálculo. Se resalta en rojo y la **Vista previa**
+  muestra cómo quedarían los marcajes. Si falta una hora, elige **Agregar marcaje**. Escribe un
+  motivo y guarda el ajuste. Puedes adjuntar evidencia. El marcaje original se conserva y, si
+  queda uno sin pareja, la incidencia sigue pendiente de revisión.
+- En **Colaboradores**, haz clic izquierdo en el nombre para abrir su historial en el periodo que
+  estás consultando. Pulsa otra celda de la fila para ver su calendario diario. En un periodo
+  abierto, puedes usar **Ajustar** incluso si el día tiene cuatro marcajes. Los duplicados que
+  quedaron fuera del cálculo por la tolerancia del cliente aparecen en el aviso de la jornada. Usa
+  **Deshacer** para revertir un ajuste.
 - **Prenómina y bonos:** cada concepto con su cantidad, tarifa y base; quién gana cada bono y
   por qué no ("✗ Retardos: 2 > 0").
 
