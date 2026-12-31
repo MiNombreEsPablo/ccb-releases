@@ -68,6 +68,26 @@ El borrado es permanente. Incluye la ficha y sus colaboradores activos y archiva
 de horarios, las vacaciones y sus ajustes, los relojes, las importaciones, los marcajes, los ajustes, el banco de tiempo, los
 cierres, los proyectos y las horas registradas en ellos. La recuperación requiere un respaldo anterior.
 
+## Política de vacaciones del cliente
+
+Para una empresa de México, abre **Política de vacaciones** al crear o editar el cliente.
+En **Reglas → Vacaciones** también puedes fijar desde cuándo aplica la política y mantener los tramos por antigüedad.
+
+- El ciclo de gestión puede ser el año calendario, el aniversario del colaborador o un intervalo manual.
+  El 1 de enero inicia un ciclo calendario. En **Días legales pendientes**, cada saldo sigue asociado
+  al aniversario que lo generó y muestra su fecha límite de otorgamiento. **Usar saldo** permite
+  elegir ese periodo como origen del descuento.
+- Los días anuales se pueden tomar de la regla por antigüedad o de una cantidad de la empresa.
+  CCB aplica al menos el mínimo del año de servicio. Los saldos iniciales ya capturados se conservan.
+- Durante el primer año puedes desactivar los anticipos, autorizarlos manualmente o usar el
+  proporcional acumulado como límite de la autorización. El proporcional estimado por baja se sigue mostrando.
+- Desde **Vacaciones → Política de vacaciones**, el colaborador puede usar la política del cliente
+  o personalizar campos con una fecha de vigencia y un motivo.
+- En **Días extra de la empresa**, usa **Otorgar días extra** para capturar cantidad, inicio y motivo.
+  Los extras se acumulan, vencen al cierre de su ciclo o vencen en una fecha elegida según la política
+  aplicada al otorgarlos. Para programarlos o registrar su uso, abre **Usar días extra** en la autorización.
+  El cargo se muestra en **Historial de días extra** y conserva el origen del saldo.
+
 ## Vacaciones por colaborador
 
 En **Clientes → Cliente → Colaboradores**, haz clic izquierdo en el nombre para abrir su historial.
